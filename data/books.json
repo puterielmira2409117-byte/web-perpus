@@ -1,0 +1,44 @@
+[
+  {
+    "id": "BK-001",
+    "title": "Arsitektur Informasi & Desain Pengalaman Pengguna Modern",
+    "author": "Dr. Ardiansyah Pratama, M.Kom.",
+    "category": "Teknologi & Desain",
+    "isAvailable": true
+  },
+  {
+    "id": "BK-002",
+    "title": "Handbook of Digital Library Systems & Semantic Web",
+    "author": "Prof. Eleanor Vance & Dr. Marcus Chen",
+    "category": "Sistem Informasi",
+    "isAvailable": true
+  },
+  {
+    "id": "BK-003",
+    "title": "Evaluasi Kegunaan Antarmuka Portal Akademik dengan Card Sorting",
+    "author": "Nadia Kusumawardhani, S.T., M.Sc.",
+    "category": "Interaksi Manusia & Komputer",
+    "isAvailable": false
+  },
+  {
+    "id": "BK-004",
+    "title": "Rancang Bangun Sistem Informasi Sirkulasi Berbasis Next.js",
+    "author": "Rizky Maulana Ramadhan",
+    "category": "Rekayasa Perangkat Lunak",
+    "isAvailable": true
+  },
+  {
+    "id": "BK-005",
+    "title": "Pemodelan Matematika & Analisis Data untuk Sains Modern",
+    "author": "Prof. Hendra Wijaya, Ph.D.",
+    "category": "Sains & Matematika",
+    "isAvailable": false
+  },
+  {
+    "id": "BK-006",
+    "title": "Designing Web Usability: A Practical Cognitive Approach",
+    "author": "Clarissa Putri Mahardika, M.Ds.",
+    "category": "Teknologi & Desain",
+    "isAvailable": true
+  }
+]
